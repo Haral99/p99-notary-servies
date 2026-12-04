@@ -1,0 +1,206 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #222;
+}
+
+/* HEADER */
+
+header {
+    background-color: #14243a;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    color: #d7b66d;
+    letter-spacing: 3px;
+}
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d7b66d;
+}
+
+/* HOMEPAGE */
+
+.hero {
+    background: linear-gradient(135deg, #14243a, #263f60);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.welcome {
+    color: #d7b66d;
+    letter-spacing: 4px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    color: #d7b66d;
+}
+
+.hero p {
+    line-height: 1.7;
+}
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    background-color: #d7b66d;
+    color: #14243a;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.button:hover {
+    background-color: white;
+}
+
+/* SECTIONS */
+
+.section {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.section h2 {
+    color: #14243a;
+    font-size: 30px;
+}
+
+.section p {
+    line-height: 1.7;
+}
+
+.dark {
+    background-color: #14243a;
+    color: white;
+}
+
+.dark h2 {
+    color: #d7b66d;
+}
+
+/* SERVICE CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #d7b66d;
+    border-radius: 10px;
+    padding: 25px;
+    width: 280px;
+}
+
+.card h3 {
+    color: #14243a;
+}
+
+/* APPOINTMENT FORM */
+
+.appointment {
+    background-color: #e9edf2;
+}
+
+form {
+    background-color: white;
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+    color: #14243a;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+}
+
+.notice {
+    max-width: 550px;
+    margin: auto;
+    font-size: 13px;
+    color: #555;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #101d30;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 13px;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
